@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# 构建产物
+build/
+*.app
+
+# 临时文件
+*.miora
+verify.swift
+
+# Xcode
+xcuserdata/
+*.xcworkspace
